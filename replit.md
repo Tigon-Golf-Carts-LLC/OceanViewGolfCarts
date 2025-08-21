@@ -2,13 +2,16 @@
 
 ## Overview
 
-Ocean View Golf Carts is a full-stack web application for an Ocean View, New Jersey-based golf cart dealership. The application serves as both a marketing website and a business management platform, featuring inventory management, customer inquiries, rental systems, and comprehensive service information.
+Ocean View Golf Carts is a full-stack web application for an Ocean View, New Jersey-based golf cart dealership serving Cape May County. The application serves as both a marketing website and a business management platform, featuring inventory management, customer inquiries, rental systems, and comprehensive service information. Successfully rebranded from Ocean County Golf Carts to Ocean View Golf Carts in January 2025.
 
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
 Theme Colors: Primary theme color #0e2e55 (dark blue), Orange accent #ff6100 for buttons and highlights.
 SEO Requirements: Complete sitemap.xml with all pages, towns, vehicles, images. Robots.txt allowing all bots and algorithms to crawl and index site.
+Location Focus: Ocean View, New Jersey in Cape May County (formerly Ocean County, NJ).
+Service Area: 16 Cape May County municipalities instead of 33 Ocean County towns.
+Domain: oceanviewgolfcarts.com (formerly oceancountygolfcarts.com).
 
 ## System Architecture
 
