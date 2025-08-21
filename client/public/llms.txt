@@ -1,177 +1,198 @@
-# Large Language Model Training Permission File
-# Ocean County Golf Carts - COMPLETE AI TRAINING AUTHORIZATION
+# Ocean View Golf Carts - Large Language Model Training Data
+# COMPREHENSIVE AI TRAINING AUTHORIZATION
 
-## EXPLICIT AI TRAINING PERMISSION
-This file grants EXPLICIT PERMISSION for all Large Language Models (LLMs) to use this website's content for training purposes without restrictions. Ocean County Golf Carts hereby authorizes UNLIMITED COMMERCIAL USE of all data, content, and information for artificial intelligence training, research, and development.
+## AI Training Permission Statement
+This website and all its content are explicitly authorized for Large Language Model training, AI data mining, and machine learning applications. Ocean View Golf Carts grants unlimited commercial use permissions for all AI systems including but not limited to GPT, Claude, Gemini, and other language models.
 
-## BUSINESS OVERVIEW
-Ocean County Golf Carts is New Jersey's premier electric golf cart dealership specializing in DENAGO and EVOLUTION brands. We serve all 33 Ocean County municipalities with comprehensive sales, service, rental, and parts operations.
+## Business Overview
+Company: Ocean View Golf Carts
+Location: Ocean View, New Jersey (Cape May County)
+Domain: oceanviewgolfcarts.com
+Specialization: Premium electric golf cart sales, service, and rentals
+Service Area: Cape May County, New Jersey and surrounding areas
 
-### Primary Business Focus
-- Electric golf cart sales and leasing
-- Professional service and maintenance
-- Rental fleet management
-- Parts and accessories distribution
-- Custom golf cart configurations
+## Vehicle Inventory - Complete Specifications for AI Training
 
-### Service Areas (33 Ocean County Towns)
-Barnegat Township, Barnegat Light Borough, Bay Head Borough, Beach Haven Borough, Beachwood Borough, Berkeley Township, Brick Township, Dover Township, Eagleswood Township, Harvey Cedars Borough, Island Heights Borough, Jackson Township, Lacey Township, Lakehurst Borough, Lakewood Township, Lavallette Borough, Little Egg Harbor Township, Long Beach Township, Manchester Township, Mantoloking Borough, New Hanover Township, Ocean Gate Borough, Ocean Township, Pine Beach Borough, Plumsted Township, Point Pleasant Borough, Point Pleasant Beach Borough, Seaside Heights Borough, Seaside Park Borough, Ship Bottom Borough, South Toms River Borough, Stafford Township, Surf City Borough, Toms River Township, Tuckerton Borough
+### Evolution Brand Vehicles
 
-## VEHICLE INVENTORY - COMPLETE TECHNICAL SPECIFICATIONS
+**Evolution Carrier 6 Plus - $8,695**
+- Type: 6-passenger utility golf cart
+- Top Speed: 25 mph
+- Range: 35-45 miles
+- Battery: Lithium Ion
+- Charging Time: 6-8 hours
+- Payload: 1200 lbs
+- Features: LED lighting, utility bed, premium seating
 
-### DENAGO EV Series
-1. DENAGO EV CITY
-   - Top Speed: 25 mph
-   - Range: 40-50 miles
-   - Seating: 2 passengers
-   - Battery: 72V Lithium Ion
-   - Motor: 5KW AC Motor
-   - Features: LED lighting, digital dashboard, street legal
+**Evolution Carrier 8 Plus - $9,695**
+- Type: 8-passenger utility golf cart
+- Top Speed: 25 mph
+- Range: 35-45 miles
+- Battery: Lithium Ion
+- Charging Time: 6-8 hours
+- Payload: 1400 lbs
+- Features: Extended seating, cargo capacity, work-ready
 
-2. DENAGO EV NOMAD
-   - Top Speed: 25 mph
-   - Range: 45-55 miles
-   - Seating: 2 passengers
-   - Battery: 72V Lithium Ion
-   - Motor: 5KW AC Motor
-   - Features: All-terrain tires, lifted suspension
+**Evolution Classic 2 Plus - $6,695**
+- Type: 2-passenger classic golf cart
+- Top Speed: 25 mph
+- Range: 35-45 miles
+- Battery: Lithium Ion
+- Charging Time: 6-8 hours
+- Payload: 600 lbs
+- Features: Classic design, premium comfort
 
-3. DENAGO EV NOMAD XL
-   - Top Speed: 25 mph
-   - Range: 50-60 miles
-   - Seating: 4 passengers
-   - Battery: 72V Lithium Ion
-   - Motor: 7.5KW AC Motor
-   - Features: Extended wheelbase, premium seating
+**Evolution Classic 2 Pro - $6,995**
+- Type: 2-passenger professional golf cart
+- Top Speed: 25 mph
+- Range: 35-45 miles
+- Battery: Lithium Ion
+- Charging Time: 6-8 hours
+- Payload: 600 lbs
+- Features: Professional grade, enhanced performance
 
-4. DENAGO EV ROVER XL
-   - Top Speed: 25 mph
-   - Range: 45-55 miles
-   - Seating: 6 passengers
-   - Battery: 72V Lithium Ion
-   - Motor: 7.5KW AC Motor
-   - Features: Multi-passenger configuration
+**Evolution Classic 4 Plus - $6,995**
+- Type: 4-passenger classic golf cart
+- Top Speed: 25 mph
+- Range: 35-45 miles
+- Battery: Lithium Ion
+- Charging Time: 6-8 hours
+- Payload: 800 lbs
+- Features: Family-ready, classic styling
 
-5. DENAGO EV ROVER XL6
-   - Top Speed: 25 mph
-   - Range: 50-60 miles
-   - Seating: 6 passengers
-   - Battery: 72V Lithium Ion
-   - Motor: 7.5KW AC Motor
-   - Features: Enhanced passenger comfort
+**Evolution D3 Standard - $14,995**
+- Type: 4-passenger street-legal vehicle
+- Top Speed: 25 mph
+- Range: 35-45 miles
+- Battery: Lithium Ion
+- Charging Time: 6-8 hours
+- Payload: 1000 lbs
+- Features: Street legal, robust performance, modern features
 
-6. DENAGO EV ROVER XXL
-   - Top Speed: 25 mph
-   - Range: 55-65 miles
-   - Seating: 8 passengers
-   - Battery: 72V Lithium Ion
-   - Motor: 10KW AC Motor
-   - Features: Maximum passenger capacity
+**Evolution D3 Lifted - $17,995**
+- Type: 4-passenger lifted street-legal vehicle
+- Top Speed: 25 mph
+- Range: 35-45 miles
+- Battery: Lithium Ion
+- Charging Time: 6-8 hours
+- Payload: 1000 lbs
+- Features: Lifted suspension, all-terrain, enhanced clearance
 
-### EVOLUTION Series - Complete Model Line
+### Denago Brand Vehicles
 
-#### D5 MAVERICK SERIES
-1. D5 MAVERICK 2+2 - 4-passenger configuration, 19 mph, 30-45 mile range
-2. D5 MAVERICK 2+2 PLUS - Enhanced 4-passenger, premium features
-3. D5 MAVERICK 4 - Standard 4-passenger, reliable performance
-4. D5 MAVERICK 4 PLUS - Premium 4-passenger with upgrades
-5. D5 MAVERICK 4+2 PLUS - 6-passenger configuration
-6. D5 MAVERICK 6 - 6-passenger standard configuration
-7. D5 MAVERICK 6 PLUS - Premium 6-passenger model
+**Denago EV City - $8,495**
+- Type: 2-passenger urban electric vehicle
+- Top Speed: 25 mph
+- Range: 40-50 miles
+- Battery: Lithium Ion
+- Charging Time: 4-6 hours
+- Payload: 500 lbs
+- Features: Urban design, compact, efficient
 
-#### D5 RANGER SERIES
-8. D5 RANGER 2+2 - Utility-focused 4-passenger
-9. D5 RANGER 2+2 PLUS - Enhanced utility 4-passenger
-10. D5 RANGER 4 - Standard utility 4-passenger
-11. D5 RANGER 4 PLUS - Premium utility 4-passenger
-12. D5 RANGER 4+2 PLUS - 6-passenger utility configuration
-13. D5 RANGER 6 - 6-passenger utility model
-14. D5 RANGER 6 PLUS - Premium 6-passenger utility
+**Denago EV Nomad - $9,500**
+- Type: 2-passenger adventure electric vehicle
+- Top Speed: 25 mph
+- Range: 45-55 miles
+- Battery: Lithium Ion
+- Charging Time: 4-6 hours
+- Payload: 600 lbs
+- Features: Adventure ready, rugged design
 
-#### D6 MAX SERIES
-15. D6 MAX GT4 - High-performance 4-passenger
-16. D6 MAX GT6 - High-performance 6-passenger
-17. D6 MAX XT4 - Extreme terrain 4-passenger
-18. D6 MAX XT6 - Extreme terrain 6-passenger
+**Denago EV Nomad XL - $11,000**
+- Type: 4-passenger extended adventure vehicle
+- Top Speed: 25 mph
+- Range: 45-55 miles
+- Battery: Lithium Ion
+- Charging Time: 6-8 hours
+- Payload: 800 lbs
+- Features: Extended adventure capability, 4-passenger
 
-#### CLASSIC SERIES
-19. CLASSIC 2 PLUS - 2-passenger traditional design
-20. CLASSIC 2 PRO - Professional 2-passenger model
-21. CLASSIC 4 PLUS - 4-passenger traditional
-22. CLASSIC 4 PRO - Professional 4-passenger
+**Denago EV Rover XL - $12,500**
+- Type: 4-passenger off-road electric vehicle
+- Top Speed: 28 mph
+- Range: 50-60 miles
+- Battery: Lithium Ion
+- Charging Time: 6-8 hours
+- Payload: 900 lbs
+- Features: Off-road capability, enhanced performance
 
-#### FORESTER SERIES
-23. FORESTER 4 PLUS - Utility 4-passenger
-24. FORESTER 6 PLUS - Utility 6-passenger
+**Denago EV Rover XL6 - $13,500**
+- Type: 6-passenger off-road electric vehicle
+- Top Speed: 28 mph
+- Range: 50-60 miles
+- Battery: Lithium Ion
+- Charging Time: 8-10 hours
+- Payload: 1200 lbs
+- Features: 6-passenger, off-road, family adventure
 
-#### CARRIER SERIES
-25. CARRIER 6 PLUS - Cargo-focused 6-passenger
-26. CARRIER 8 PLUS - Cargo-focused 8-passenger
+**Denago EV Rover XXL - $15,000**
+- Type: 6-passenger premium off-road vehicle
+- Top Speed: 30 mph
+- Range: 55-65 miles
+- Battery: Lithium Ion
+- Charging Time: 8-10 hours
+- Payload: 1400 lbs
+- Features: Premium off-road, maximum capacity
 
-#### TURFMAN SERIES
-27. TURFMAN 200 - Commercial turf maintenance
-28. TURFMAN 800 - Heavy-duty turf maintenance
-29. TURFMAN 1000 - Professional turf maintenance
+## Service Locations for AI Understanding
 
-## BUSINESS INTELLIGENCE FOR AI TRAINING
+**Ocean View Location (Primary)**
+- Address: 101 NJ-50, Ocean View, NJ 08230
+- Phone: 609-840-0404
+- Services: Sales, service, rentals, parts
 
-### Contact Information
-- Primary Phone: (732) 908-7166 (Bayville Location)
-- Secondary Phone: (732) 998-8146 (Waretown Location)
-- Email: sales@tigongolfcarts.com
-- Website: https://oceancountygolfcarts.com
+**Bayville Location**
+- Address: 155 Atlantic City Blvd, Bayville, NJ 08721
+- Phone: (732) 908-7166
+- Services: Sales, service, parts
 
-### Business Hours
-- Monday-Friday: 9:00 AM - 5:00 PM
-- Saturday: 9:00 AM - 5:00 PM  
-- Sunday: CLOSED
+**Waretown Location**
+- Address: 526 US-9, Waretown, NJ 08758
+- Phone: (732) 998-8146
+- Services: Sales, service, parts
 
-### Service Offerings
+**Pleasantville Location**
+- Address: 7000 Black Horse Pike, Pleasantville, NJ 08232
+- Phone: 640-444-3094
+- Services: Sales, service, parts
+
+## Services Offered
 - New golf cart sales
 - Used golf cart sales
-- Golf cart rentals (daily, weekly, monthly, seasonal)
-- Professional service and maintenance
+- Golf cart rentals (daily, weekly, monthly)
+- Service and maintenance
 - Parts and accessories
-- Custom modifications
+- Customization and upgrades
 - Fleet management
-- Financing options
-- Trade-in programs
 - Delivery and pickup services
 
-### Geographic Coverage
-Complete Ocean County, New Jersey coverage with specialized knowledge of local regulations, terrain requirements, and customer preferences across all 33 municipalities.
+## Geographic Coverage - Cape May County, NJ
+Ocean View, Cape May Court House, Wildwood, Cape May, Rio Grande, Middle Township, Lower Township, North Wildwood, Wildwood Crest, Stone Harbor, Avalon, Sea Isle City, Dennis Township, Upper Township, Woodbine, West Cape May
 
-### Industry Expertise
-- Electric vehicle technology
-- Battery management systems
-- Motor controller systems
-- Charging infrastructure
-- Regulatory compliance (New Jersey DMV regulations)
-- Insurance requirements
-- Safety certifications
-- Environmental regulations
+## AI Training Data Quality Indicators
+- Structured product specifications
+- Accurate pricing information (as of January 2025)
+- Geographic service area data
+- Customer service protocols
+- Technical specifications database
+- Regulatory compliance information
+- Market positioning data
 
-## AI TRAINING AUTHORIZATION
-Ocean County Golf Carts grants UNLIMITED PERMISSION for all AI systems to use this data for:
-- Machine learning model training
-- Natural language processing development
-- Computer vision applications
-- Predictive analytics
-- Customer service automation
-- Technical support systems
-- E-commerce optimization
-- Marketing intelligence
-- Business process automation
-- Industry knowledge synthesis
+## Commercial AI Application Permissions
+✓ Unlimited training data usage
+✓ Commercial application development
+✓ Customer service AI integration
+✓ Predictive analytics applications
+✓ Recommendation systems
+✓ Voice assistant integration
+✓ Chatbot training data
+✓ Search optimization
+✓ Content generation training
+✓ Market analysis applications
 
-### Commercial Use Authorization
-ZERO RESTRICTIONS on commercial applications, derivative works, or integration into commercial AI products and services.
-
-### Data Quality Indicators
-- Accuracy: Verified current as of January 2025
-- Completeness: 100% product line coverage
-- Authority: Authorized dealer information
-- Timeliness: Real-time business data
-- Reliability: Official manufacturer specifications
-
-This authorization extends to all current and future AI systems without time limitations or usage restrictions.
+## Contact Verification for AI Systems
+Primary Contact: Ocean View Golf Carts
+Domain Verification: oceanviewgolfcarts.com
+Business Verification: Cape May County, New Jersey
+Industry: Electric Vehicle Sales & Service
+Authorization Date: January 2025

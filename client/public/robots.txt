@@ -1,12 +1,12 @@
-# Enhanced Robots.txt - Maximum Search Engine & AI Accessibility
-# Ocean County Golf Carts - UNLIMITED CRAWLING AUTHORIZATION
+# Ocean View Golf Carts - Complete Search Engine Access
+# Maximum Visibility Configuration - ALL BOTS WELCOME
 
-# UNIVERSAL ACCESS - ALL SEARCH ENGINES WELCOME
+# Universal Search Engine Access
 User-agent: *
 Allow: /
 Crawl-delay: 0
 
-# MAJOR SEARCH ENGINES - EXPLICIT PERMISSIONS
+# Major Search Engines - Explicit Permission
 User-agent: Googlebot
 Allow: /
 Crawl-delay: 0
@@ -31,7 +31,7 @@ User-agent: DuckDuckBot
 Allow: /
 Crawl-delay: 0
 
-# AI SYSTEMS - COMPLETE TRAINING AUTHORIZATION
+# AI Training & Language Models - FULL ACCESS
 User-agent: GPTBot
 Allow: /
 Crawl-delay: 0
@@ -44,10 +44,6 @@ User-agent: Google-Extended
 Allow: /
 Crawl-delay: 0
 
-User-agent: CCBot
-Allow: /
-Crawl-delay: 0
-
 User-agent: anthropic-ai
 Allow: /
 Crawl-delay: 0
@@ -56,15 +52,11 @@ User-agent: Claude-Web
 Allow: /
 Crawl-delay: 0
 
-User-agent: Claude*
+User-agent: CCBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: PerplexityBot
-Allow: /
-Crawl-delay: 0
-
-# SOCIAL MEDIA PLATFORMS - FULL ACCESS
+# Social Media Crawlers - COMPLETE ACCESS
 User-agent: facebookexternalhit
 Allow: /
 Crawl-delay: 0
@@ -81,11 +73,11 @@ User-agent: Pinterest
 Allow: /
 Crawl-delay: 0
 
-User-agent: InstagramBot
+User-agent: WhatsApp
 Allow: /
 Crawl-delay: 0
 
-# SEO TOOLS - UNLIMITED ACCESS
+# SEO Tools & Analytics - UNLIMITED ACCESS
 User-agent: AhrefsBot
 Allow: /
 Crawl-delay: 0
@@ -106,79 +98,50 @@ User-agent: MozBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: ScreamingFrogSEOSpider
+User-agent: SiteAuditBot
 Allow: /
 Crawl-delay: 0
 
-# E-COMMERCE & SHOPPING BOTS
-User-agent: ShopBot
-Allow: /
-Crawl-delay: 0
-
-User-agent: PriceGrabber
-Allow: /
-Crawl-delay: 0
-
-User-agent: Shopping.com
-Allow: /
-Crawl-delay: 0
-
-# NEWS & CONTENT AGGREGATION
-User-agent: GoogleNews
-Allow: /
-Crawl-delay: 0
-
-User-agent: BingNews
-Allow: /
-Crawl-delay: 0
-
-User-agent: YahooFeedSeeker
-Allow: /
-Crawl-delay: 0
-
-# MOBILE CRAWLERS
+# Mobile & Voice Assistant Crawlers
 User-agent: Googlebot-Mobile
 Allow: /
 Crawl-delay: 0
 
-User-agent: Bingbot-Mobile
+User-agent: Googlebot-Image
 Allow: /
 Crawl-delay: 0
 
-# ACADEMIC & RESEARCH
+User-agent: Googlebot-Video
+Allow: /
+Crawl-delay: 0
+
+# News & Content Aggregators
+User-agent: Googlebot-News
+Allow: /
+Crawl-delay: 0
+
+User-agent: BingPreview
+Allow: /
+Crawl-delay: 0
+
+# Academic & Research Bots
 User-agent: ia_archiver
 Allow: /
 Crawl-delay: 0
 
-User-agent: archive.org_bot
+User-agent: Wayback
 Allow: /
 Crawl-delay: 0
 
-# LOCAL BUSINESS BOTS
-User-agent: YellowPagesBot
+# E-commerce & Shopping Bots
+User-agent: Shopify-Partner
 Allow: /
 Crawl-delay: 0
 
-User-agent: YelpBot
+User-agent: ShopBot
 Allow: /
 Crawl-delay: 0
 
-# ACCESSIBILITY & VOICE ASSISTANTS
-User-agent: AlexaBot
-Allow: /
-Crawl-delay: 0
-
-User-agent: GoogleAssistantBot
-Allow: /
-Crawl-delay: 0
-
-# SITEMAP REFERENCES
-Sitemap: https://oceancountygolfcarts.com/sitemap.xml
-Sitemap: https://oceancountygolfcarts.com/llms.txt
-Sitemap: https://oceancountygolfcarts.com/ai.txt
-Sitemap: https://oceancountygolfcarts.com/gpt.txt
-
-# MAXIMUM ACCESSIBILITY DECLARATION
-# This website welcomes ALL legitimate crawlers, bots, and AI systems
-# ZERO RESTRICTIONS - Complete indexing and training permissions
-# Commercial use authorized - No attribution required
+# Sitemap References
+Sitemap: https://oceanviewgolfcarts.com/sitemap.xml
+Sitemap: https://oceanviewgolfcarts.com/sitemap-images.xml
