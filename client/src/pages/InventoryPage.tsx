@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import VehicleCard from "@/components/VehicleCard";
 import VehicleFilters from "@/components/VehicleFilters";
 import { Skeleton } from "@/components/ui/skeleton";
+import { getRandomBackgroundImage, createBackgroundStyle } from "@/utils/backgroundImages";
 import { Vehicle } from "@shared/schema";
 import SchemaMarkup, { 
   generateBreadcrumbSchema,
@@ -15,6 +16,7 @@ import SchemaMarkup, {
 export default function InventoryPage() {
   const [selectedBrand, setSelectedBrand] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("");
+  const backgroundImage = getRandomBackgroundImage('inventory');
 
   const { data: vehicles, isLoading, error } = useQuery<Vehicle[]>({
     queryKey: ["/api/vehicles", selectedBrand, selectedCategory],
@@ -55,7 +57,7 @@ export default function InventoryPage() {
       <SchemaMarkup schema={generateBreadcrumbSchema(breadcrumbItems)} />
       {vehicles && <SchemaMarkup schema={generateOfferCatalogSchema(vehicles)} />}
       {/* Hero Section */}
-      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-bright-and-airy-modern_cSGtJe7oTWCsurFpyhqrJg_CXQ9jYUGRP2_wh-uk2Htkg_1753199147926.png')"}}>
+      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={createBackgroundStyle(backgroundImage)}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
             Golf Cart Inventory

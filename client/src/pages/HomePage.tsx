@@ -15,6 +15,7 @@ import SchemaMarkup, {
   generateServiceSchema,
   generateOfferCatalogSchema
 } from "@/components/SchemaMarkup";
+import { getRandomBackgroundImage, createBackgroundStyle } from "@/utils/backgroundImages";
 
 export default function HomePage() {
   const { data: vehicles } = useQuery<Vehicle[]>({
@@ -22,6 +23,7 @@ export default function HomePage() {
   });
 
   const featuredVehicles = vehicles?.slice(0, 3) || [];
+  const backgroundImage = getRandomBackgroundImage('home');
 
   return (
     <div className="min-h-screen">
@@ -32,7 +34,7 @@ export default function HomePage() {
       <SchemaMarkup schema={generateServiceSchema()} />
       {vehicles && <SchemaMarkup schema={generateOfferCatalogSchema(vehicles)} />}
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-theme-primary via-blue-800 to-theme-primary text-white py-20 px-4 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(59, 130, 246, 0.8), rgba(14, 46, 85, 0.8)), url('/attached_assets/Ocean County Golf Carts New Jersey 3_1753197335727.jpeg')"}}>
+      <section className="relative bg-gradient-to-br from-theme-primary via-blue-800 to-theme-primary text-white py-20 px-4 bg-cover bg-center bg-no-repeat" style={createBackgroundStyle(backgroundImage)}>
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>

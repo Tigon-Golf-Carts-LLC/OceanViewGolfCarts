@@ -11,6 +11,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
 import { MapPin, Phone, Mail, Globe, Clock } from "lucide-react";
+import { getRandomBackgroundImage, createBackgroundStyle } from "@/utils/backgroundImages";
 import { contactFormSchema, ContactForm } from "@shared/schema";
 
 export default function ContactPage() {
@@ -108,18 +109,30 @@ export default function ContactPage() {
     { day: "Sunday", hours: "CLOSED" },
   ];
 
-  return (
-    <div className="max-w-7xl mx-auto px-4 py-8">
-      <div className="text-center mb-12">
-        <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-          Contact Ocean View Golf Carts
-        </h1>
-        <p className="text-xl text-gray-600">
-          Get in touch with our team for sales, service, and support
-        </p>
-      </div>
+  const backgroundImage = getRandomBackgroundImage('contact');
 
-      <div className="grid lg:grid-cols-2 gap-8">
+  return (
+    <div className="min-h-screen">
+      {/* Hero Section */}
+      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={createBackgroundStyle(backgroundImage)}>
+        <div className="max-w-7xl mx-auto text-center">
+          <h1 className="text-5xl font-bold mb-6">Contact Ocean View Golf Carts</h1>
+          <p className="text-xl mb-8 max-w-3xl mx-auto">
+            Get in touch with our team for sales, service, and support throughout Cape May County and surrounding areas.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+              Call Now 1-844-844-6638
+            </Button>
+            <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-gray-900">
+              Email Us Today
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      <div className="max-w-7xl mx-auto px-4 py-8">
+        <div className="grid lg:grid-cols-2 gap-8">
         {/* Contact Information */}
         <div className="space-y-6">
           <Card>
@@ -293,6 +306,7 @@ export default function ContactPage() {
             </Form>
           </CardContent>
         </Card>
+        </div>
       </div>
     </div>
   );

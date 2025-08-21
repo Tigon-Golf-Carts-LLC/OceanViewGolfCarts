@@ -3,8 +3,11 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import SEOHead from "@/components/SEOHead";
 import { Check, Phone, Users, Car } from "lucide-react";
+import { getRandomBackgroundImage, createBackgroundStyle } from "@/utils/backgroundImages";
 
 export default function RentalsPage() {
+  const backgroundImage = getRandomBackgroundImage('rentals');
+  
   const rentalFeatures = [
     "Street legal with seat belts",
     "Flexible pickup and return",
@@ -203,6 +206,25 @@ export default function RentalsPage() {
       />
       
       <div className="min-h-screen bg-gray-50">
+        {/* Hero Section */}
+        <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={createBackgroundStyle(backgroundImage)}>
+          <div className="max-w-7xl mx-auto text-center">
+            <h1 className="text-5xl font-bold mb-6">Golf Cart Rentals</h1>
+            <p className="text-xl mb-8 max-w-3xl mx-auto">
+              Premium golf cart rentals throughout Cape May County. Perfect for beach trips, golf courses, and neighborhood transportation in Ocean View and surrounding areas.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+                <Phone className="w-4 h-4 mr-2" />
+                Reserve Today
+              </Button>
+              <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-gray-900">
+                View Pricing
+              </Button>
+            </div>
+          </div>
+        </section>
+
         {/* Why Choose Our Rentals Section */}
         <section className="py-16 px-4 bg-gray-100">
           <div className="max-w-6xl mx-auto">
