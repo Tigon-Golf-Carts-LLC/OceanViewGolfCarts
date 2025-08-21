@@ -1,13 +1,25 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { MapPin, Phone, Clock, Star, Facebook, ExternalLink } from "lucide-react";
+import { MapPin, Phone, Clock, Star, Facebook, ExternalLink, Youtube, Instagram } from "lucide-react";
 import { Link } from "wouter";
 
 export default function ShowroomPage() {
   const locations = [
     {
-      name: "TIGON Golf Carts Bayville",
+      name: "Ocean View Golf Carts - Ocean View",
+      address: "101 NJ-50, Ocean View, NJ 08230",
+      phone: "609-840-0404",
+      coordinates: "39.22254797811702, -74.70417212536503",
+      googleMapsUrl: "https://www.google.com/maps?cid=6446924254429489274",
+      facebookUrl: "https://www.facebook.com/TigonGolfCartsOceanView/",
+      websiteUrl: "https://tigongolfcarts.com/ocean-view/",
+      youtubeUrl: "https://www.youtube.com/@TIGONGolfCartsOceanViewNJ",
+      reviewUrl: "https://g.page/r/CXqoHr9zE3hZEBM/review",
+      city: "Ocean View"
+    },
+    {
+      name: "Ocean View Golf Carts - Bayville",
       address: "155 Atlantic City Blvd, Bayville, NJ 08721",
       phone: "(732) 908-7166",
       coordinates: "39.9277698,-74.1748497",
@@ -18,7 +30,7 @@ export default function ShowroomPage() {
       city: "Bayville"
     },
     {
-      name: "TIGON Golf Carts Waretown",
+      name: "Ocean View Golf Carts - Waretown",
       address: "526 US-9, Waretown, NJ 08758",
       phone: "(732) 998-8146",
       coordinates: "",
@@ -27,6 +39,29 @@ export default function ShowroomPage() {
       websiteUrl: "https://tigongolfcarts.com/waretown/",
       reviewUrl: "https://g.page/r/CbW1M1DbsuugEBM/review",
       city: "Waretown"
+    },
+    {
+      name: "Ocean View Golf Carts - Pleasantville",
+      address: "7000 Black Horse Pike, Pleasantville, NJ 08232",
+      phone: "640-444-3094",
+      coordinates: "39.38812835576412, -74.5186949022294",
+      googleMapsUrl: "https://www.google.com/maps?cid=7635149767591436869",
+      facebookUrl: "https://www.facebook.com/TigonGolfCartPleasantville",
+      websiteUrl: "https://tigongolfcarts.com/pleasantville/",
+      pinterestUrl: "https://www.pinterest.com/tigongolfcarts/tigon-golf-carts-in-pleasantville-nj/",
+      reviewUrl: "https://g.page/r/CUWiMchCgPVpEBM/review",
+      city: "Pleasantville"
+    },
+    {
+      name: "Ocean View Golf Carts - New Jersey",
+      address: "New Jersey",
+      phone: "1-844-844-6638",
+      coordinates: "40.073132,-74.724323",
+      googleMapsUrl: "https://www.google.com/maps?cid=15178469885958324473",
+      websiteUrl: "https://tigongolfcarts.com/new-jersey/",
+      youtubeUrl: "https://www.youtube.com/@TIGONGolfCartsNewJersey",
+      reviewUrl: "https://g.page/r/CfmAgjrxwaTSEBM/review",
+      city: "New Jersey"
     }
   ];
 
@@ -39,7 +74,7 @@ export default function ShowroomPage() {
             Golf Cart Showroom
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Visit our TIGON Golf Cart dealership locations in Ocean County, New Jersey. 
+            Visit our Ocean View Golf Carts dealership locations across New Jersey. 
             Experience our full lineup of DENAGO and EVOLUTION electric vehicles in person.
           </p>
           <div className="flex justify-center">
@@ -56,10 +91,10 @@ export default function ShowroomPage() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4 text-theme-primary">Our Locations</h2>
-            <p className="text-xl text-gray-600">Two convenient locations serving Ocean County and surrounding areas</p>
+            <p className="text-xl text-gray-600">Five convenient locations serving Ocean View, Cape May County, and surrounding areas</p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {locations.map((location, index) => (
               <Card key={index} className="hover:shadow-xl transition-shadow border-2 hover:border-theme-orange">
                 <CardHeader className="pb-4">
@@ -132,10 +167,24 @@ export default function ShowroomPage() {
 
                     {/* Social Links */}
                     <div className="flex gap-3 pt-2">
-                      <a href={location.facebookUrl} target="_blank" rel="noopener noreferrer" 
-                         className="text-gray-600 hover:text-blue-600 transition-colors">
-                        <Facebook className="w-5 h-5" />
-                      </a>
+                      {location.facebookUrl && (
+                        <a href={location.facebookUrl} target="_blank" rel="noopener noreferrer" 
+                           className="text-gray-600 hover:text-blue-600 transition-colors">
+                          <Facebook className="w-5 h-5" />
+                        </a>
+                      )}
+                      {location.youtubeUrl && (
+                        <a href={location.youtubeUrl} target="_blank" rel="noopener noreferrer" 
+                           className="text-gray-600 hover:text-red-600 transition-colors">
+                          <Youtube className="w-5 h-5" />
+                        </a>
+                      )}
+                      {location.pinterestUrl && (
+                        <a href={location.pinterestUrl} target="_blank" rel="noopener noreferrer" 
+                           className="text-gray-600 hover:text-red-500 transition-colors">
+                          <Instagram className="w-5 h-5" />
+                        </a>
+                      )}
                       <a href={location.websiteUrl} target="_blank" rel="noopener noreferrer"
                          className="text-gray-600 hover:text-theme-orange transition-colors">
                         <ExternalLink className="w-5 h-5" />
