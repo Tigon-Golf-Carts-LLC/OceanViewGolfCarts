@@ -27,19 +27,13 @@ export default function Navigation() {
     <nav className="bg-white shadow-sm sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <div className="flex items-center space-x-3">
-            <div className="rounded-lg">
+          <div className="flex items-center">
+            <Link href="/" className="flex items-center">
               <img 
-                src="/attached_assets/Ocean County Golf Carts (3)_1753196262875.png" 
-                alt="Ocean County Golf Carts Logo" 
-                className="h-16 w-16"
+                src="/attached_assets/Ocean View Golf Carts (1)_1755799993409.png" 
+                alt="Ocean View Golf Carts Logo" 
+                className="h-14 w-auto"
               />
-            </div>
-            <Link href="/">
-              <div className="cursor-pointer">
-                <div className="text-lg font-bold text-theme-primary">OCEAN COUNTY</div>
-                <div className="text-lg font-bold text-theme-primary -mt-1">GOLF CARTS</div>
-              </div>
             </Link>
           </div>
 
