@@ -128,7 +128,7 @@ export const vehicleData: Vehicle[] = [
     category: "D3 Series",
     price: 14995,
     description: "Standard D3 electric golf cart with robust performance and modern features.",
-    images: ["/attached_assets/EVOLUTIOND3STANDARD_1751893232492_1752720853702_1753146283104.jpg"],
+    images: ["/attached_assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg"],
     specifications: {
       topSpeed: "25 mph",
       range: "35-45 miles",
@@ -148,7 +148,7 @@ export const vehicleData: Vehicle[] = [
     category: "D3 Series",
     price: 17995,
     description: "Lifted D3 electric golf cart with enhanced ground clearance and all-terrain capability.",
-    images: ["/attached_assets/EVOLUTIOND3LIFTED_1751893232492_1752720853701_1753146283104.jpg"],
+    images: ["/attached_assets/EVOLUTIOND6MAXXT4_1751893159005_1753135437836.jpg"],
     specifications: {
       topSpeed: "25 mph",
       range: "35-45 miles",
