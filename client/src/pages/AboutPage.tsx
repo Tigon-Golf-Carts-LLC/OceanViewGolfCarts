@@ -26,9 +26,9 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: "2010", event: "NJ Golf Carts founded in Ocean County" },
+    { year: "2010", event: "Ocean View Golf Carts founded in Ocean View" },
     { year: "2012", event: "Became authorized EVOLUTION dealer" },
-    { year: "2015", event: "Expanded to serve all of New Jersey" },
+    { year: "2015", event: "Expanded to serve all of Cape May County" },
     { year: "2018", event: "Added DENAGO to our brand portfolio" },
     { year: "2020", event: "Opened second service location" },
     { year: "2023", event: "Reached 500+ satisfied customers" }
@@ -39,9 +39,9 @@ export default function AboutPage() {
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/Ocean County Golf Carts New Jersey 3_1753197335727.jpeg')"}}>
         <div className="max-w-7xl mx-auto text-center">
-          <h1 className="text-5xl font-bold mb-6">About Ocean County Golf Carts</h1>
+          <h1 className="text-5xl font-bold mb-6">About Ocean View Golf Carts</h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Ocean County's premier golf cart dealership, dedicated to providing 
+            Ocean View's premier golf cart dealership, dedicated to providing 
             exceptional service and quality vehicles since 2010.
           </p>
         </div>
@@ -54,8 +54,8 @@ export default function AboutPage() {
             <div>
               <h2 className="text-4xl font-bold mb-6 text-gray-900">Our Story</h2>
               <p className="text-lg text-gray-600 mb-6">
-                Founded in 2010 in Ocean County, Ocean County Golf Carts began with a simple mission: 
-                to provide high-quality golf carts and exceptional service to customers throughout the region.
+                Founded in 2010 in Ocean View, Ocean View Golf Carts began with a simple mission: 
+                to provide high-quality golf carts and exceptional service to customers throughout Cape May County.
               </p>
               <p className="text-lg text-gray-600 mb-6">
                 What started as a small local dealership has grown into the area's premier golf cart destination, 
@@ -196,10 +196,10 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             <div>
-              <h2 className="text-4xl font-bold mb-6 text-gray-900">About Ocean County Golf Carts</h2>
+              <h2 className="text-4xl font-bold mb-6 text-gray-900">About Ocean View Golf Carts</h2>
               <p className="text-lg text-gray-600 mb-6">
-                From our headquarters in Ocean County, we proudly serve customers throughout 
-                multiple counties in the region. Our commitment to quality service extends 
+                From our headquarters in Ocean View, we proudly serve customers throughout 
+                Cape May County and the surrounding Jersey Shore region. Our commitment to quality service extends 
                 across our service area.
               </p>
               <div className="flex items-center gap-4 mb-6">
@@ -225,25 +225,20 @@ export default function AboutPage() {
                 allowFullScreen 
                 loading="lazy" 
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Ocean County, NJ Map"
+                title="Cape May County, NJ Map"
               />
             </div>
           </div>
           
           {/* Towns List Below Map */}
           <div className="mt-12 bg-blue-50 p-8 rounded-lg">
-            <h3 className="text-xl font-semibold mb-4 text-center">Ocean County Towns We Serve</h3>
+            <h3 className="text-xl font-semibold mb-4 text-center">Cape May County Towns We Serve</h3>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 text-sm text-gray-700">
               {[
-                "Barnegat Township", "Barnegat Light Borough", "Bay Head Borough", "Beach Haven Borough",
-                "Beachwood Borough", "Berkeley Township", "Brick Township", "Eagleswood Township",
-                "Harvey Cedars Borough", "Island Heights Borough", "Jackson Township", "Lacey Township",
-                "Lakehurst Borough", "Lakewood Township", "Lavallette Borough", "Little Egg Harbor Township",
-                "Long Beach Township", "Manchester Township", "Mantoloking Borough", "Ocean Gate Borough",
-                "Ocean Township", "Pine Beach Borough", "Plumsted Township", "Point Pleasant Borough",
-                "Point Pleasant Beach Borough", "Seaside Heights Borough", "Seaside Park Borough", "Ship Bottom Borough",
-                "South Toms River Borough", "Stafford Township", "Surf City Borough", "Toms River Township",
-                "Tuckerton Borough"
+                "Ocean View", "Dennis Township", "Cape May City", "Cape May Point Borough", "West Cape May Borough",
+                "North Wildwood City", "Wildwood City", "Wildwood Crest Borough", "West Wildwood Borough",
+                "Stone Harbor Borough", "Avalon Borough", "Sea Isle City", "Ocean City",
+                "Upper Township", "Middle Township", "Lower Township", "Woodbine Borough"
               ].map((town, index) => (
                 <div key={index} className="py-1">
                   {town}
@@ -261,7 +256,7 @@ export default function AboutPage() {
             Ready to Join Our Family?
           </h2>
           <p className="text-xl mb-8">
-            Experience the Ocean County Golf Carts difference for yourself
+            Experience the Ocean View Golf Carts difference for yourself
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">

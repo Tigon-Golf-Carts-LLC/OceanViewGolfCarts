@@ -86,8 +86,8 @@ export default function ServicesPage() {
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">Professional Services</h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Expert maintenance, repair, and customization services to keep your golf cart 
-            running perfectly and looking great.
+            Expert maintenance, repair, and customization services from Ocean View's leading golf cart professionals 
+            to keep your golf cart running perfectly and looking great.
           </p>
           <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
             Schedule Service
@@ -101,7 +101,7 @@ export default function ServicesPage() {
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4 text-gray-900">Our Services</h2>
             <p className="text-xl text-gray-600">
-              Complete golf cart services from certified professionals
+              Complete golf cart services from Ocean View's certified professionals
             </p>
           </div>
 

@@ -71,34 +71,34 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Bayville Location",
-      value: "Bayville, NJ",
+      label: "Ocean View Location",
+      value: "Ocean View, NJ",
     },
     {
       icon: Phone,
-      label: "Bayville Phone",
+      label: "Ocean View Phone",
       value: "(732) 908-7166",
     },
     {
       icon: MapPin,
-      label: "Waretown Location", 
-      value: "Waretown, NJ",
+      label: "Dennis Township Location", 
+      value: "Dennis Township, NJ",
     },
     {
       icon: Phone,
-      label: "Waretown Phone",
+      label: "Dennis Township Phone",
       value: "(732) 998-8146",
     },
     {
       icon: Mail,
       label: "Email",
-      value: "info@oceancountygolfcarts.com",
+      value: "info@oceanviewgolfcarts.com",
     },
     {
       icon: Globe,
       label: "Website",
-      value: "oceancountygolfcarts.com",
-      link: "https://oceancountygolfcarts.com",
+      value: "oceanviewgolfcarts.com",
+      link: "https://oceanviewgolfcarts.com",
     },
   ];
 
@@ -112,7 +112,7 @@ export default function ContactPage() {
     <div className="max-w-7xl mx-auto px-4 py-8">
       <div className="text-center mb-12">
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-          Contact Ocean County Golf Carts
+          Contact Ocean View Golf Carts
         </h1>
         <p className="text-xl text-gray-600">
           Get in touch with our team for sales, service, and support

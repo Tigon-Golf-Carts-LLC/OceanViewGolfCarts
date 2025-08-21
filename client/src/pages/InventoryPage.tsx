@@ -45,8 +45,8 @@ export default function InventoryPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://oceancountygolfcarts.com" },
-    { name: "Inventory", url: "https://oceancountygolfcarts.com/inventory" }
+    { name: "Home", url: "https://oceanviewgolfcarts.com" },
+    { name: "Inventory", url: "https://oceanviewgolfcarts.com/inventory" }
   ];
 
   return (
@@ -62,7 +62,7 @@ export default function InventoryPage() {
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
             Browse our extensive collection of premium electric golf carts from DENAGO and EVOLUTION. 
-            Find the perfect vehicle for your needs with our advanced filtering options.
+            Serving Ocean View and Cape May County with quality vehicles and professional service.
           </p>
         </div>
       </section>
