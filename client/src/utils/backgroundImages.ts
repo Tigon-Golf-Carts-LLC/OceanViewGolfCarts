@@ -34,7 +34,11 @@ export function getRandomBackgroundImage(seed?: string): string {
  * Create a background style object with gradient overlay and image
  */
 export function createBackgroundStyle(imagePath: string): React.CSSProperties {
+  console.log('Creating background style for:', imagePath);
   return {
-    backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('${imagePath}')`
+    backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('${imagePath}')`,
+    backgroundSize: 'cover',
+    backgroundPosition: 'center',
+    backgroundRepeat: 'no-repeat'
   };
 }

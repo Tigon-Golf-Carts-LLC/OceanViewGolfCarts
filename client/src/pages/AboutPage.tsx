@@ -36,11 +36,12 @@ export default function AboutPage() {
   ];
 
   const backgroundImage = getRandomBackgroundImage('about');
+  console.log('About page background image:', backgroundImage);
 
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
-      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={createBackgroundStyle(backgroundImage)}>
+      <section className="relative py-20 px-4 text-white" style={createBackgroundStyle(backgroundImage)}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">About Ocean View Golf Carts</h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
