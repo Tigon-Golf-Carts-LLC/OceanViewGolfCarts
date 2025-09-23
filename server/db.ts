@@ -24,18 +24,46 @@ export async function createDatabaseConnection() {
         );
       }
 
-      // Validate DATABASE_URL format
+      // Validate DATABASE_URL format and check if it's a Neon URL
+      let databaseUrl: URL;
       try {
-        new URL(process.env.DATABASE_URL);
+        databaseUrl = new URL(process.env.DATABASE_URL);
       } catch (error) {
         throw new Error(
           "DATABASE_URL is not a valid URL. Please check the database connection string."
         );
       }
 
-      // Create database connection
+      // Log database connection info (without exposing credentials)
+      console.log(`Connecting to database host: ${databaseUrl.hostname}`);
+      
+      // Check if this is a Neon database URL
+      const isNeonDatabase = databaseUrl.hostname.includes('neon.tech') || 
+                           databaseUrl.hostname.includes('neondb.io') ||
+                           databaseUrl.hostname.includes('amazonaws.com');
+      
+      if (isNeonDatabase) {
+        console.log("Detected Neon/cloud database, configuring for serverless connection");
+      }
+
+      // Create database connection with TLS configuration
+      // For Neon databases, we need to handle TLS certificate issues
+      const isProduction = process.env.NODE_ENV === "production";
+      
+      // Configure TLS settings for Neon connection
+      if (!isProduction) {
+        // In development, allow self-signed certificates for local testing
+        // This is safe for development but should never be used in production
+        process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";
+      }
+      
       const sql = neon(process.env.DATABASE_URL);
       db = drizzle(sql, { schema });
+      
+      // Reset TLS setting after connection creation
+      if (!isProduction) {
+        delete process.env.NODE_TLS_REJECT_UNAUTHORIZED;
+      }
 
       console.log(`Database connection established successfully (attempt ${attempt})`);
       return db;
