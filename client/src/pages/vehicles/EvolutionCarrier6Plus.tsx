@@ -10,9 +10,12 @@ export default function EvolutionCarrier6Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® Carrier 6 Plus - Utility Golf Cart | Ocean County Golf Carts"
-        description="Discover the EVOLUTION® Carrier 6 Plus with enhanced cargo capacity and utility features. Perfect for work and recreation with 6-passenger seating."
-        keywords="EVOLUTION Carrier 6 Plus, utility golf cart, cargo capacity, 6-passenger, work vehicle, EVOLUTION dealer Ocean County"
+        autoGenerate={true}
+        h1Text="Carrier 6 Plus"
+        customBenefit="Discover premium EVOLUTION Carrier 6 Plus utility golf carts with enhanced cargo capacity and 6-passenger seating for work and recreation"
+        heroImage={vehicleImage}
+        canonicalUrl="https://oceanviewgolfcarts.com/vehicles/evolution-carrier-6-plus"
+        keywords="EVOLUTION Carrier 6 Plus, utility golf cart, cargo capacity, 6-passenger, work vehicle, EVOLUTION dealer Cape May County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

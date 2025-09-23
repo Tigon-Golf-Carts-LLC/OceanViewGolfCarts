@@ -10,9 +10,12 @@ export default function EvolutionForester4Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® FORESTER 4 PLUS - Premium Utility Golf Cart | Ocean County Golf Carts"
-        description="Discover the EVOLUTION® FORESTER 4 PLUS lineup and its unique features. Premium electric utility vehicle designed for rugged terrain and heavy-duty work."
-        keywords="EVOLUTION FORESTER 4 PLUS, utility golf cart, electric utility vehicle, work cart, EVOLUTION dealer Ocean County"
+        autoGenerate={true}
+        h1Text="FORESTER 4 PLUS"
+        customBenefit="Discover premium EVOLUTION FORESTER 4 PLUS with rugged utility design for heavy-duty work applications"
+        heroImage={foresterImage}
+        canonicalUrl="https://oceanviewgolfcarts.com/vehicles/evolution-forester-4-plus"
+        keywords="EVOLUTION FORESTER 4 PLUS, utility golf cart, electric utility vehicle, work cart, EVOLUTION dealer Cape May County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

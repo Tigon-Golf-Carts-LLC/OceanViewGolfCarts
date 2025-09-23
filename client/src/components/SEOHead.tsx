@@ -1,43 +1,97 @@
 import { useEffect } from "react";
+import { SEOMetadata, generateSEOMetadata } from "@/utils/seo";
 
 interface SEOHeadProps {
-  title: string;
-  description: string;
+  title?: string;
+  description?: string;
   keywords?: string;
   canonicalUrl?: string;
   townName?: string;
+  // New props for enhanced metadata
+  ogImage?: string;
+  ogImageWidth?: number;
+  ogImageHeight?: number;
+  twitterImage?: string;
+  h1Text?: string;
+  filename?: string;
+  customBenefit?: string;
+  heroImage?: string;
+  backgroundStyle?: any;
+  // Auto-generate metadata from page content
+  autoGenerate?: boolean;
 }
 
 export default function SEOHead({ 
   title, 
   description, 
-  keywords = "golf carts, Ocean View, Cape May County, electric golf carts, golf cart sales, golf cart service", 
+  keywords, 
   canonicalUrl,
-  townName 
+  townName,
+  ogImage,
+  ogImageWidth = 1200,
+  ogImageHeight = 630,
+  twitterImage,
+  h1Text,
+  filename,
+  customBenefit,
+  heroImage,
+  backgroundStyle,
+  autoGenerate = false
 }: SEOHeadProps) {
   useEffect(() => {
+    // Auto-generate metadata if requested
+    let finalTitle = title;
+    let finalDescription = description;
+    let finalKeywords = keywords;
+    let finalOgImage = ogImage || "/og/logo.png";
+    
+    if (autoGenerate) {
+      const generated = generateSEOMetadata({
+        title: title,
+        h1Text: h1Text,
+        filename: filename,
+        customDescription: customBenefit ? `${customBenefit} Call 1-844-844-6638.` : undefined,
+        heroImage: heroImage,
+        backgroundStyle: backgroundStyle,
+        keywords: keywords,
+        canonicalUrl: canonicalUrl
+      });
+      
+      finalTitle = generated.title;
+      finalDescription = generated.description;
+      finalKeywords = generated.keywords;
+      finalOgImage = generated.image;
+    }
+    
+    // Ensure description ends with phone number if not already present
+    if (finalDescription && !finalDescription.includes('1-844-844-6638')) {
+      finalDescription = finalDescription.replace(/\.$/, '') + '. Call 1-844-844-6638.';
+    }
+    
     // Set page title
-    document.title = title;
+    document.title = finalTitle || "Ocean View Golf Carts - Premium Golf Cart Dealership";
     
     // Update meta description
     const metaDescription = document.querySelector('meta[name="description"]');
+    const descriptionContent = finalDescription || "Premium electric golf carts and professional service throughout Cape May County. Call 1-844-844-6638.";
     if (metaDescription) {
-      metaDescription.setAttribute("content", description);
+      metaDescription.setAttribute("content", descriptionContent);
     } else {
       const meta = document.createElement("meta");
       meta.name = "description";
-      meta.content = description;
+      meta.content = descriptionContent;
       document.head.appendChild(meta);
     }
     
     // Update meta keywords
+    const keywordContent = finalKeywords || "golf carts, Ocean View, Cape May County, electric golf carts, golf cart sales, golf cart service";
     const metaKeywords = document.querySelector('meta[name="keywords"]');
     if (metaKeywords) {
-      metaKeywords.setAttribute("content", keywords);
+      metaKeywords.setAttribute("content", keywordContent);
     } else {
       const meta = document.createElement("meta");
       meta.name = "keywords";
-      meta.content = keywords;
+      meta.content = keywordContent;
       document.head.appendChild(meta);
     }
     
@@ -90,9 +144,13 @@ export default function SEOHead({
       }
     };
     
-    updateOGTag("og:title", title);
-    updateOGTag("og:description", description);
+    updateOGTag("og:title", finalTitle || "Ocean View Golf Carts - Premium Golf Cart Dealership");
+    updateOGTag("og:description", descriptionContent);
     updateOGTag("og:type", "website");
+    updateOGTag("og:image", finalOgImage);
+    updateOGTag("og:image:width", ogImageWidth.toString());
+    updateOGTag("og:image:height", ogImageHeight.toString());
+    updateOGTag("og:image:type", "image/png");
     if (canonicalUrl) {
       updateOGTag("og:url", canonicalUrl);
     }
@@ -111,8 +169,9 @@ export default function SEOHead({
     };
     
     updateTwitterTag("twitter:card", "summary_large_image");
-    updateTwitterTag("twitter:title", title);
-    updateTwitterTag("twitter:description", description);
+    updateTwitterTag("twitter:title", finalTitle || "Ocean View Golf Carts - Premium Golf Cart Dealership");
+    updateTwitterTag("twitter:description", descriptionContent);
+    updateTwitterTag("twitter:image", twitterImage || finalOgImage);
     
     // Structured Data (JSON-LD)
     if (townName) {
@@ -177,7 +236,7 @@ export default function SEOHead({
         document.head.appendChild(script);
       }
     }
-  }, [title, description, keywords, canonicalUrl, townName]);
+  }, [title, description, keywords, canonicalUrl, townName, ogImage, ogImageWidth, ogImageHeight, twitterImage, h1Text, filename, customBenefit, heroImage, backgroundStyle, autoGenerate]);
 
   return null;
 }

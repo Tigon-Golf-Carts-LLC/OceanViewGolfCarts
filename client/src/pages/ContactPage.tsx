@@ -13,6 +13,7 @@ import { useToast } from "@/hooks/use-toast";
 import { MapPin, Phone, Mail, Globe, Clock } from "lucide-react";
 import { getRandomBackgroundImage, createBackgroundStyle } from "@/utils/backgroundImages";
 import { contactFormSchema, ContactForm } from "@shared/schema";
+import SEOHead from "@/components/SEOHead";
 
 export default function ContactPage() {
   const { toast } = useToast();
@@ -113,6 +114,16 @@ export default function ContactPage() {
 
   return (
     <div className="min-h-screen">
+      {/* SEO Head */}
+      <SEOHead 
+        autoGenerate={true}
+        h1Text="Contact Ocean View Golf Carts"
+        customBenefit="Get in touch with our expert team for personalized golf cart sales and service solutions"
+        heroImage={backgroundImage}
+        backgroundStyle={createBackgroundStyle(backgroundImage)}
+        canonicalUrl="https://oceanviewgolfcarts.com/contact"
+      />
+      
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={createBackgroundStyle(backgroundImage)}>
         <div className="max-w-7xl mx-auto text-center">

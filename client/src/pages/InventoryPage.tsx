@@ -11,6 +11,7 @@ import SchemaMarkup, {
   generateBreadcrumbSchema,
   generateOfferCatalogSchema
 } from "@/components/SchemaMarkup";
+import SEOHead from "@/components/SEOHead";
 
 
 export default function InventoryPage() {
@@ -53,6 +54,16 @@ export default function InventoryPage() {
 
   return (
     <div className="min-h-screen">
+      {/* SEO Head */}
+      <SEOHead 
+        autoGenerate={true}
+        h1Text="Golf Cart Inventory"
+        customBenefit="Browse our extensive collection of premium electric golf carts from DENAGO and EVOLUTION with expert service and competitive pricing"
+        heroImage={backgroundImage}
+        backgroundStyle={createBackgroundStyle(backgroundImage)}
+        canonicalUrl="https://oceanviewgolfcarts.com/inventory"
+      />
+      
       {/* Schema Markup */}
       <SchemaMarkup schema={generateBreadcrumbSchema(breadcrumbItems)} />
       {vehicles && <SchemaMarkup schema={generateOfferCatalogSchema(vehicles)} />}

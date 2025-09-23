@@ -15,6 +15,7 @@ import SchemaMarkup, {
   generateServiceSchema,
   generateOfferCatalogSchema
 } from "@/components/SchemaMarkup";
+import SEOHead from "@/components/SEOHead";
 import { getRandomBackgroundImage, createBackgroundStyle } from "@/utils/backgroundImages";
 
 export default function HomePage() {
@@ -27,6 +28,16 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen">
+      {/* SEO Head */}
+      <SEOHead 
+        autoGenerate={true}
+        h1Text="Ocean View Golf Carts Premier Dealership"
+        customBenefit="Discover our extensive selection of premium electric golf carts with professional service throughout Cape May County"
+        heroImage={backgroundImage}
+        backgroundStyle={createBackgroundStyle(backgroundImage)}
+        canonicalUrl="https://oceanviewgolfcarts.com"
+      />
+      
       {/* Schema Markup */}
       <SchemaMarkup schema={generateOrganizationSchema()} />
       <SchemaMarkup schema={generateLocalBusinessSchema()} />

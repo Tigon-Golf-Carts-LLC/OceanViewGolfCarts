@@ -59,9 +59,11 @@ export default function NewAboutPage() {
   return (
     <>
       <SEOHead 
-        title="About Ocean County Golf Carts - Your Premier Golf Cart Dealer"
-        description="Learn about Ocean County Golf Carts, New Jersey's trusted golf cart dealer serving all 33 municipalities with premium DENAGO and EVOLUTION vehicles since 2010."
-        keywords="Ocean County golf carts, about us, golf cart dealer New Jersey, DENAGO dealer, EVOLUTION dealer"
+        autoGenerate={true}
+        h1Text="About Ocean View Golf Carts"
+        customBenefit="Learn about Ocean View Golf Carts' commitment to quality products and exceptional customer service throughout Cape May County"
+        canonicalUrl="https://oceanviewgolfcarts.com/about"
+        keywords="Cape May County golf carts, about us, golf cart dealer New Jersey, DENAGO dealer, EVOLUTION dealer"
       />
       
       <div className="min-h-screen bg-gray-50">

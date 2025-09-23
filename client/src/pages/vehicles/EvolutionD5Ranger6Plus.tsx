@@ -10,9 +10,12 @@ export default function EvolutionD5Ranger6Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D5 RANGER 6 PLUS - Premium Electric Golf Cart | Ocean County Golf Carts"
-        description="Discover the EVOLUTION® D5 RANGER 6 PLUS - Ultimate in electric vehicle performance with advanced capabilities and premium features. Available at Ocean County Golf Carts."
-        keywords="EVOLUTION D5 RANGER 6 PLUS, electric golf cart, premium electric vehicle, EVOLUTION dealer Ocean County"
+        autoGenerate={true}
+        h1Text="D5 RANGER 6 PLUS"
+        customBenefit="Discover premium EVOLUTION D5 RANGER 6 PLUS electric golf carts with advanced features and superior 6-passenger seating"
+        heroImage={rangerImage}
+        canonicalUrl="https://oceanviewgolfcarts.com/vehicles/evolution-d5-ranger-6-plus"
+        keywords="EVOLUTION D5 RANGER 6 PLUS, electric golf cart, premium electric vehicle, EVOLUTION dealer Cape May County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

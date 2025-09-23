@@ -200,8 +200,12 @@ export default function RentalsPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Rentals - Ocean View Golf Carts"
-        description="Rent premium golf carts in Cape May County, NJ. Daily, weekly, and monthly rental options available with full insurance and delivery service."
+        autoGenerate={true}
+        h1Text="Golf Cart Rentals"
+        customBenefit="Rent high-quality golf carts for your special events with flexible terms and professional service"
+        heroImage={backgroundImage}
+        backgroundStyle={createBackgroundStyle(backgroundImage)}
+        canonicalUrl="https://oceanviewgolfcarts.com/rentals"
         keywords="golf cart rental, Cape May County rentals, golf cart hire, Ocean View New Jersey golf cart rental"
       />
       

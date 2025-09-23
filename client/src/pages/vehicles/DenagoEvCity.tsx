@@ -10,9 +10,12 @@ export default function DenagoEvCity() {
   return (
     <>
       <SEOHead 
-        title="DENAGO® EV CITY - Urban Electric Vehicle | Ocean County Golf Carts"
-        description="Discover the EV CITY lineup and its unique features designed for urban mobility. Street-legal NEV perfect for city transportation and neighborhood use."
-        keywords="DENAGO EV CITY, street legal electric vehicle, NEV, urban mobility, DENAGO dealer Ocean County"
+        autoGenerate={true}
+        h1Text="EV CITY"
+        customBenefit="Discover premium DENAGO EV CITY electric vehicles designed for urban mobility with street-legal capabilities"
+        heroImage={cityImage}
+        canonicalUrl="https://oceanviewgolfcarts.com/vehicles/denago-ev-city"
+        keywords="DENAGO EV CITY, street legal electric vehicle, NEV, urban mobility, DENAGO dealer Cape May County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

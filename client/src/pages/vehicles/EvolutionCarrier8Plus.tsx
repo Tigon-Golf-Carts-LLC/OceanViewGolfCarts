@@ -10,9 +10,12 @@ export default function EvolutionCarrier8Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® Carrier 8 Plus - Maximum Capacity Utility Cart | Ocean County Golf Carts"
-        description="Experience the EVOLUTION® Carrier 8 Plus with maximum seating and cargo capacity. Perfect for large group transportation and utility work."
-        keywords="EVOLUTION Carrier 8 Plus, 8-passenger golf cart, maximum capacity, utility vehicle, EVOLUTION dealer Ocean County"
+        autoGenerate={true}
+        h1Text="Carrier 8 Plus"
+        customBenefit="Experience premium EVOLUTION Carrier 8 Plus with maximum seating and cargo capacity for large group transportation"
+        heroImage={vehicleImage}
+        canonicalUrl="https://oceanviewgolfcarts.com/vehicles/evolution-carrier-8-plus"
+        keywords="EVOLUTION Carrier 8 Plus, 8-passenger golf cart, maximum capacity, utility vehicle, EVOLUTION dealer Cape May County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

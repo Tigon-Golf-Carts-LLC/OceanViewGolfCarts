@@ -10,9 +10,12 @@ export default function EvolutionD6MaxXT4() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D6 Max XT4 - Extreme Terrain Golf Cart | Ocean County Golf Carts"
-        description="Experience the EVOLUTION® D6 Max XT4 with extreme terrain capabilities. Four-passenger off-road golf cart with enhanced rugged design and high performance."
-        keywords="EVOLUTION D6 Max XT4, extreme terrain golf cart, off-road golf cart, 4-passenger, rugged design, EVOLUTION dealer Ocean County"
+        autoGenerate={true}
+        h1Text="Max XT4"
+        customBenefit="Experience premium EVOLUTION D6 Max XT4 with extreme terrain capabilities and rugged off-road design"
+        heroImage={vehicleImage}
+        canonicalUrl="https://oceanviewgolfcarts.com/vehicles/evolution-d6-max-xt4"
+        keywords="EVOLUTION D6 Max XT4, extreme terrain golf cart, off-road golf cart, 4-passenger, rugged design, EVOLUTION dealer Cape May County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

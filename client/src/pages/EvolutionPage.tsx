@@ -5,6 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Vehicle } from "@shared/schema";
+import SEOHead from "@/components/SEOHead";
 import evolutionD5Ranger6Image from "@assets/EVOLUTIOND5RANGER6_1751893159004_1753135350623.jpg";
 import evolutionD5Ranger4PlusImage from "@assets/EVOLUTIOND5RANGER4PLUS_1751893115782_1753135350622.jpg";
 import evolutionForester4PlusImage from "@assets/EVOLUTIONFORESTER4PLUS_1751893159005_1753135437836.jpg";
@@ -72,6 +73,14 @@ export default function EvolutionPage() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-8">
+      {/* SEO Head */}
+      <SEOHead 
+        autoGenerate={true}
+        h1Text="EVOLUTION"
+        customBenefit="Discover premium EVOLUTION electric golf carts with advanced features and superior performance"
+        canonicalUrl="https://oceanviewgolfcarts.com/evolution"
+      />
+      
       {/* Brand Hero */}
       <div 
         className="relative bg-cover bg-center h-64 md:h-80 rounded-xl mb-8"
@@ -175,8 +184,8 @@ export default function EvolutionPage() {
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute top-4 right-4">
-                    <Badge className={vehicle.status === "available" ? "bg-emerald-100 text-emerald-800" : "bg-yellow-100 text-yellow-800"}>
-                      {vehicle.status === "available" ? "Available" : "Pre-Order"}
+                    <Badge className={vehicle.inStock ? "bg-emerald-100 text-emerald-800" : "bg-yellow-100 text-yellow-800"}>
+                      {vehicle.inStock ? "Available" : "Contact Us"}
                     </Badge>
                   </div>
                 </div>
@@ -185,7 +194,7 @@ export default function EvolutionPage() {
                   <p className="text-gray-600 text-sm mb-4">{vehicle.description}</p>
                   <div className="flex justify-between items-center mb-4">
                     <span className="text-sm text-gray-500">
-                      {vehicle.driveType.toUpperCase()} • {vehicle.seats} Seats
+                      {vehicle.specifications.seatingCapacity} Seats • {vehicle.brand}
                     </span>
                     <span className="text-lg font-bold text-navy">
                       {formatPrice(vehicle.price)}

@@ -10,9 +10,12 @@ export default function EvolutionClassic2Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® Classic 2 Plus - Compact Golf Cart | Ocean County Golf Carts"
-        description="Discover the EVOLUTION® Classic 2 Plus with timeless design and reliable performance. Perfect compact 2-passenger golf cart for traditional golf."
-        keywords="EVOLUTION Classic 2 Plus, 2-passenger golf cart, compact golf cart, traditional design, EVOLUTION dealer Ocean County"
+        autoGenerate={true}
+        h1Text="Classic 2 Plus"
+        customBenefit="Discover premium EVOLUTION Classic 2 Plus with timeless design and reliable performance for traditional golf"
+        heroImage={vehicleImage}
+        canonicalUrl="https://oceanviewgolfcarts.com/vehicles/evolution-classic-2-plus"
+        keywords="EVOLUTION Classic 2 Plus, 2-passenger golf cart, compact golf cart, traditional design, EVOLUTION dealer Cape May County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

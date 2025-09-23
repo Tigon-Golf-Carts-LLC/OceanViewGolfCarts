@@ -40,9 +40,11 @@ export default function NewServicesPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Services & Repair | Ocean County Golf Carts"
-        description="Professional golf cart services including maintenance, repair, battery service, and custom modifications. Serving Ocean County, NJ with certified technicians."
-        keywords="golf cart service, golf cart repair, battery replacement, maintenance, Ocean County"
+        autoGenerate={true}
+        h1Text="Professional Golf Cart Services"
+        customBenefit="Professional golf cart maintenance and repair services to keep your vehicle running perfectly"
+        canonicalUrl="https://oceanviewgolfcarts.com/services"
+        keywords="golf cart service, golf cart repair, battery replacement, maintenance, Cape May County"
       />
       
       <div className="min-h-screen bg-gray-50">

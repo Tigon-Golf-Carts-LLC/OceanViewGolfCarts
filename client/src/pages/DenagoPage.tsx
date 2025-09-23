@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Check } from "lucide-react";
+import SEOHead from "@/components/SEOHead";
 
 export default function DenagoPage() {
   const features = [
@@ -13,6 +14,14 @@ export default function DenagoPage() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-8">
+      {/* SEO Head */}
+      <SEOHead 
+        autoGenerate={true}
+        h1Text="DENAGO"
+        customBenefit="Discover premium DENAGO electric golf carts with advanced features and superior performance"
+        canonicalUrl="https://oceanviewgolfcarts.com/denago"
+      />
+      
       {/* Brand Hero */}
       <div 
         className="relative bg-cover bg-center h-64 md:h-80 rounded-xl mb-8"

@@ -10,9 +10,12 @@ export default function DenagoEvNomad() {
   return (
     <>
       <SEOHead 
-        title="DENAGO® EV NOMAD - Adventure Electric Vehicle | Ocean County Golf Carts"
-        description="Discover the DENAGO® EV NOMAD designed for outdoor adventures and off-road capability. Perfect for camping, hunting, and recreational activities."
-        keywords="DENAGO EV NOMAD, adventure electric vehicle, off-road golf cart, outdoor recreation, DENAGO dealer Ocean County"
+        autoGenerate={true}
+        h1Text="EV NOMAD"
+        customBenefit="Discover premium DENAGO EV NOMAD adventure electric vehicles designed for outdoor exploration and off-road adventures"
+        heroImage={nomadImage}
+        canonicalUrl="https://oceanviewgolfcarts.com/vehicles/denago-ev-nomad"
+        keywords="DENAGO EV NOMAD, adventure electric vehicle, off-road golf cart, outdoor recreation, DENAGO dealer Cape May County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

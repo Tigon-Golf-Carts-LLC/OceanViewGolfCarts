@@ -10,9 +10,12 @@ export default function EvolutionTurfman1000() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® TURFMAN 1000 - Commercial Utility Vehicle | Ocean County Golf Carts"
-        description="Discover the EVOLUTION® TURFMAN 1000 lineup and its unique features. Heavy-duty commercial utility vehicle for landscaping and maintenance work."
-        keywords="EVOLUTION TURFMAN 1000, commercial utility vehicle, landscaping cart, maintenance vehicle, EVOLUTION dealer Ocean County"
+        autoGenerate={true}
+        h1Text="TURFMAN 1000"
+        customBenefit="Discover premium EVOLUTION TURFMAN 1000 commercial utility vehicles built for heavy-duty landscaping and maintenance work"
+        heroImage={turfmanImage}
+        canonicalUrl="https://oceanviewgolfcarts.com/vehicles/evolution-turfman-1000"
+        keywords="EVOLUTION TURFMAN 1000, commercial utility vehicle, landscaping cart, maintenance vehicle, EVOLUTION dealer Cape May County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
