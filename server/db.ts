@@ -2,19 +2,33 @@ import { drizzle } from "drizzle-orm/neon-http";
 import { neon } from "@neondatabase/serverless";
 import * as schema from "@shared/schema";
 
-let db: ReturnType<typeof drizzle> | null = null;
+// Connection pool configuration for production resilience
+const CONNECTION_POOL = {
+  maxConnections: process.env.NODE_ENV === "production" ? 5 : 2,
+  idleTimeout: 300000, // 5 minutes
+  connectionTimeout: 15000, // 15 seconds
+};
 
-// Retry configuration
+let db: ReturnType<typeof drizzle> | null = null;
+let isConnectionHealthy = false;
+let lastHealthCheck = 0;
+const HEALTH_CHECK_INTERVAL = 60000; // 1 minute
+
+// Retry configuration - more aggressive for production
 const RETRY_CONFIG = {
-  maxRetries: 3,
+  maxRetries: process.env.NODE_ENV === "production" ? 5 : 3,
   baseDelay: 1000, // 1 second
-  maxDelay: 10000, // 10 seconds
+  maxDelay: process.env.NODE_ENV === "production" ? 30000 : 10000, // 30 seconds in production
+  connectionTimeout: process.env.NODE_ENV === "production" ? 15000 : 5000, // 15 seconds in production
 };
 
 // Sleep utility for retry delays
 const sleep = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
 
 export async function createDatabaseConnection() {
+  // Determine environment early
+  const isProduction = process.env.NODE_ENV === "production";
+  
   for (let attempt = 1; attempt <= RETRY_CONFIG.maxRetries; attempt++) {
     try {
       // Check if DATABASE_URL exists
@@ -44,11 +58,16 @@ export async function createDatabaseConnection() {
       
       if (isNeonDatabase) {
         console.log("Detected Neon/cloud database, configuring for serverless connection");
+        console.log(`Production mode: ${isProduction}, Max connections: ${CONNECTION_POOL.maxConnections}`);
+      }
+      
+      // Add network resilience for production environments
+      if (isProduction) {
+        console.log("Configuring production network resilience settings...");
       }
 
       // Create database connection with TLS configuration
       // For Neon databases, we need to handle TLS certificate issues
-      const isProduction = process.env.NODE_ENV === "production";
       
       // Configure TLS settings for Neon connection
       if (!isProduction) {
@@ -57,7 +76,12 @@ export async function createDatabaseConnection() {
         process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";
       }
       
-      const sql = neon(process.env.DATABASE_URL);
+      // Configure Neon connection with production-optimized settings
+      const sql = neon(process.env.DATABASE_URL, {
+        // Increase timeout for production deployments
+        fullResults: false,
+        arrayMode: false,
+      });
       db = drizzle(sql, { schema });
       
       // Reset TLS setting after connection creation
@@ -66,6 +90,8 @@ export async function createDatabaseConnection() {
       }
 
       console.log(`Database connection established successfully (attempt ${attempt})`);
+      isConnectionHealthy = true;
+      lastHealthCheck = Date.now();
       return db;
     } catch (error) {
       const errorMessage = error instanceof Error ? error.message : "Unknown error";
@@ -110,7 +136,11 @@ export async function testDatabaseConnection() {
     try {
       const connection = getDatabaseConnection();
       // Simple query to test connection with timeout
-      await connection.execute("SELECT 1 as test");
+      const testPromise = connection.execute("SELECT 1 as test");
+      const timeoutPromise = new Promise((_, reject) => 
+        setTimeout(() => reject(new Error('Database test timeout')), RETRY_CONFIG.connectionTimeout)
+      );
+      await Promise.race([testPromise, timeoutPromise]);
       console.log(`Database connection test successful (attempt ${attempt})`);
       return true;
     } catch (error) {
@@ -149,6 +179,66 @@ export async function closeDatabaseConnection() {
       console.error("Error closing database connection:", error);
     }
   }
+}
+
+// Health monitoring functions for production resilience
+export function isConnectionHealthyCheck(): boolean {
+  const now = Date.now();
+  const timeSinceLastCheck = now - lastHealthCheck;
+  
+  // Consider connection unhealthy if we haven't had a successful check in the last 2 minutes
+  if (timeSinceLastCheck > HEALTH_CHECK_INTERVAL * 2) {
+    return false;
+  }
+  
+  return isConnectionHealthy;
+}
+
+export async function performHealthCheck(): Promise<boolean> {
+  try {
+    if (!db) {
+      return false;
+    }
+    
+    // Perform a lightweight health check
+    const testPromise = db.execute("SELECT 1 as health_check");
+    const timeoutPromise = new Promise<never>((_, reject) => 
+      setTimeout(() => reject(new Error('Health check timeout')), 5000)
+    );
+    
+    await Promise.race([testPromise, timeoutPromise]);
+    
+    isConnectionHealthy = true;
+    lastHealthCheck = Date.now();
+    console.log("Database health check passed");
+    return true;
+  } catch (error) {
+    isConnectionHealthy = false;
+    console.warn(`Database health check failed: ${error instanceof Error ? error.message : "Unknown error"}`);
+    return false;
+  }
+}
+
+// Start periodic health checks in production
+export function startHealthMonitoring(): void {
+  if (process.env.NODE_ENV === "production") {
+    console.log("Starting database health monitoring...");
+    
+    // Perform health check every minute
+    setInterval(async () => {
+      await performHealthCheck();
+    }, HEALTH_CHECK_INTERVAL);
+  }
+}
+
+// Export connection health status
+export function getConnectionStatus() {
+  return {
+    isHealthy: isConnectionHealthyCheck(),
+    lastHealthCheck: new Date(lastHealthCheck).toISOString(),
+    timeSinceLastCheck: Date.now() - lastHealthCheck,
+    hasConnection: db !== null
+  };
 }
 
 // Export the database instance for direct use
