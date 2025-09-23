@@ -2,6 +2,8 @@ import express, { type Request, Response, NextFunction } from "express";
 import { createServer } from "http";
 import routes from "./routes";
 import { setupVite, serveStatic, log } from "./vite";
+import { createDatabaseConnection, testDatabaseConnection } from "./db";
+import { getStorage, initializeStorage } from "./storage";
 
 const app = express();
 app.use(express.json());
@@ -41,6 +43,45 @@ app.use((req, res, next) => {
 });
 
 (async () => {
+  // Database initialization
+  let useDatabaseStorage = false;
+  try {
+    log("Initializing database connection...");
+    
+    // Create database connection
+    createDatabaseConnection();
+    
+    // Test the connection
+    await testDatabaseConnection();
+    
+    useDatabaseStorage = true;
+    log("Database connection successful");
+  } catch (error) {
+    const errorMessage = error instanceof Error ? error.message : "Unknown database error";
+    log(`Database initialization failed: ${errorMessage}`);
+    
+    // In production, we want to fail fast if database is not available
+    if (process.env.NODE_ENV === "production") {
+      log("Exiting due to database connection failure in production mode");
+      process.exit(1);
+    } else {
+      log("Continuing with fallback storage in development mode");
+    }
+  }
+  
+  // Initialize storage based on database availability
+  initializeStorage(useDatabaseStorage);
+  
+  // Initialize database with sample data if using database storage
+  if (useDatabaseStorage) {
+    try {
+      await getStorage().initializeDatabase();
+      log("Database initialization completed successfully");
+    } catch (error) {
+      log(`Database sample data initialization failed: ${error}`);
+    }
+  }
+
   app.use(routes);
   const server = createServer(app);
 

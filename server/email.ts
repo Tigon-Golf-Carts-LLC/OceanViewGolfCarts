@@ -1,5 +1,13 @@
 import nodemailer from 'nodemailer';
-import { ContactForm } from '@shared/schema';
+// Contact form input type (without auto-generated fields)
+type ContactFormInput = {
+  firstName: string;
+  lastName: string;
+  email: string;
+  phone: string;
+  interest: string;
+  message: string;
+};
 
 // Create a transporter for sending emails
 const getEmailTransporter = () => {
@@ -23,12 +31,12 @@ const getEmailTransporter = () => {
   });
 };
 
-export const sendContactEmail = async (formData: ContactForm): Promise<boolean> => {
+export const sendContactEmail = async (formData: ContactFormInput): Promise<boolean> => {
   try {
     const transporter = getEmailTransporter();
 
     // Format the interest type for display
-    const interestLabels = {
+    const interestLabels: Record<string, string> = {
       sales: 'Sales Inquiry',
       service: 'Service Request',
       parts: 'Parts Inquiry',
