@@ -49,7 +49,7 @@ app.use((req, res, next) => {
     log("Initializing database connection...");
     
     // Create database connection
-    createDatabaseConnection();
+    await createDatabaseConnection();
     
     // Test the connection
     await testDatabaseConnection();
